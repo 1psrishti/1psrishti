@@ -1,5 +1,6 @@
 ---
 Like building mobile applications, designing UIs, learning new tech.\
+Currently pursuing a masters degree in CSE at LNMIIT Jaipur.\
 Winner SIH '22 🏆
 
 #### Connect with me:
