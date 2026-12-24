@@ -20,7 +20,7 @@ Winner SIH '22 🏆
 
 #### Languages, tools & frameworks I'm familiar with:
 
-[![Skills](https://skillicons.dev/icons?i=androidstudio,flutter,react,cpp,c,py,dart,html,css,js,java,kotlin,firebase,mysql,figma,arduino,raspberrypi,vscode,git,bash)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=androidstudio,flutter,react,cpp,c,py,dart,html,css,js,java,kotlin,firebase,mysql,postgres,supabase,figma,arduino,raspberrypi,vscode,git,bash)](https://skillicons.dev)
 
 <br>
 
